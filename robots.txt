@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://voidkakrot.github.io/by-him/sitemap.xml
-
+Sitemap: https://voidkakrot.github.io/sitemap.xml
