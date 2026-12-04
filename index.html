@@ -28,42 +28,13 @@
     "inLanguage": "ar"
   }
   </script>
-  <style>
-    :root { color-scheme: light; --ink: #18213a; --muted: #5d6880; --brand: #5a45d6; --paper: #f5f6fb; }
-    * { box-sizing: border-box; }
-    body { margin: 0; min-height: 100vh; background: radial-gradient(circle at 85% 10%, #e8e6ff 0, transparent 34%), var(--paper); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
-    main { width: min(100% - 32px, 900px); margin: 0 auto; padding: clamp(48px, 10vh, 100px) 0; }
-    .hero { background: #fff; border: 1px solid #e7e9f1; border-radius: 28px; padding: clamp(28px, 7vw, 64px); box-shadow: 0 24px 70px #20264b12; }
-    .brand { display: flex; align-items: center; gap: 16px; margin-bottom: 30px; }
-    .brand img { width: 72px; height: 72px; border-radius: 18px; object-fit: contain; background: #fff; }
-    .brand strong { font-size: 1.1rem; letter-spacing: .04em; }
-    h1 { margin: 0 0 16px; font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.25; }
-    .intro { max-width: 680px; margin: 0; color: var(--muted); font-size: clamp(1.05rem, 2.7vw, 1.25rem); line-height: 1.9; }
-    .features { display: flex; flex-wrap: wrap; gap: 10px; margin: 26px 0 32px; padding: 0; list-style: none; }
-    .features li { padding: 9px 14px; border-radius: 999px; background: #f0efff; color: #4033a1; font-size: .95rem; }
-    .cta { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; border-radius: 14px; background: var(--brand); color: white; font-weight: 700; text-decoration: none; }
-    .cta:hover { background: #4734c2; }
-    .cta:focus-visible { outline: 3px solid #9c91ff; outline-offset: 3px; }
-    footer { margin-top: 22px; color: var(--muted); font-size: .9rem; text-align: center; }
-  </style>
+  <style>html, body { margin: 0; min-height: 100%; background: #fff; }</style>
 </head>
 <body>
-  <main>
-    <section class="hero" aria-labelledby="page-title">
-      <div class="brand">
-        <img src="https://voidkakrot.github.io/by-him/logo.jpg" alt="شعار BY HIM" width="72" height="72">
-        <strong lang="en" dir="ltr">BY HIM</strong>
-      </div>
-      <h1 id="page-title">منصتك للامتحانات والمحاضرات</h1>
-      <p class="intro">BY HIM منصة تعليمية تساعدك تذاكر بتركيز: حلّ امتحانات تفاعلية، تابع المحاضرات، وراجع تقدمك الدراسي من مكان واحد.</p>
-      <ul class="features" aria-label="مميزات المنصة">
-        <li>امتحانات تفاعلية</li>
-        <li>محاضرات منظمة</li>
-        <li>متابعة التقدم</li>
-      </ul>
-      <a class="cta" href="https://voidkakrot.github.io/by-him/">افتح منصة BY HIM</a>
-    </section>
-    <footer>© BY HIM</footer>
-  </main>
+  <script>
+    window.setTimeout(function () {
+      window.location.replace("https://voidkakrot.github.io/by-him/" + window.location.search + window.location.hash);
+    }, 1000);
+  </script>
 </body>
 </html>
